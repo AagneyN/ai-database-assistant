@@ -1,0 +1,16 @@
+[
+  {
+    "article_id": 1,
+    "title": "How to create database in SQL Server",
+    "content": "Use CREATE DATABASE command followed by database name.",
+    "category": "SQL Server",
+    "author": "Srini Reddy"
+  },
+  {
+    "article_id": 2,
+    "title": "Fix login failed for user error",
+    "content": "Check SQL authentication mode and user permissions.",
+    "category": "SQL Server",
+    "author": "Anil Kumar"
+  }
+]

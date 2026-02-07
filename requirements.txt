@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymongo
+openai
+langchain
+faiss-cpu
+streamlit
+python-dotenv
